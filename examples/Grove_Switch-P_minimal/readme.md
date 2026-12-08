@@ -10,5 +10,5 @@ Mit dem Schalter wird eine LED ein- und ausgeschaltet.
 ## Serieller Monitor
 
 - öffne den Seriellen Monitor
-- stelle die Geschwindigkeit auf 9600 ein
+- stelle die Geschwindigkeit auf 115200 ein
 - `Schalter an!` oder `Schalter aus!`
