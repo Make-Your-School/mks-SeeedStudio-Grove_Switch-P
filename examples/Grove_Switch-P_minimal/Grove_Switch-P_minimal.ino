@@ -1,3 +1,5 @@
+// minimal Beispiel um mit einem Schalter eine LED zu schalten.
+// für eine Anleitung schaue in die readme.md Datei.
 
 // Der digitale Pin des Schalters
 const int pinSchalter = 2;
