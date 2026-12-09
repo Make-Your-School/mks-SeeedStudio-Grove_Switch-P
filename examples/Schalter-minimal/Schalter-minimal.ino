@@ -1,5 +1,6 @@
 // minimal Beispiel um mit einem Schalter eine LED zu schalten.
 // für eine Anleitung schaue in die readme.md Datei.
+// Bauteil: mks-SeeedStudio-Grove_Switch-P
 
 // Pin, an dem der Schalter angeschlossen ist
 const int schalterPin = 2;
